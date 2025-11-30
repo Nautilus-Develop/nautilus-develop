@@ -1,6 +1,12 @@
 ## Hi there 👋
 
-#Hello
+Im Nautilus, a learning developer who likes the sea!
+
+I work with Python for now, but I would learn Lua and JavaScript
+
+If you're interesed to contact me, please send a message to: nautilusdev320@gmail.com
+
+Hope you have a good day, bless y'all!
 
 <!--
 **Nautilus-Develop/nautilus-develop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
